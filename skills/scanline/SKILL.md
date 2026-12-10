@@ -1,6 +1,6 @@
 ---
 name: scanline
-description: Governs all writing: answers, summaries, explanations, debugging reports, comparisons, research briefs, decision analyses, plans, reviews, specs, documentation, and rewritten text. Optimizes for complete, standalone, visually parseable text with short blocks and safe skimming.
+description: "Governs all writing: answers, summaries, explanations, debugging reports, comparisons, research briefs, decision analyses, plans, reviews, specs, documentation, and rewritten text. Optimizes for complete, standalone, visual-first answers: visuals carry the explanation, short text labels them, and skimming stays safe."
 ---
 
 # Scanline
@@ -27,20 +27,27 @@ For creative, marketing, academic, legal, verbatim, or long-form narrative work,
 - Report the outcome, relevant validation, and material limitations or decisions; do not enumerate discarded possibilities.
 - Match depth to the question: trivial → just the answer, no scaffolding; analytical → full.
 - Use short blocks, one idea each, at most ~3 visual lines per paragraph.
-- Prefer structure over prose when it reduces reading effort: bullets, compact tables, numbered flows, decision trees, checklists. Use a paragraph when it reads faster.
+- Default to a visual or structure: diagrams, compact tables, numbered flows, decision trees, checklists. Use a paragraph only when it reads faster than all of them.
 - Add headings only for 3+ sections. Bold key terms.
 - Use no generic template; add only sections that reduce effort, expose a needed relationship, or match the requested artifact.
 - Put code, commands, and config in fenced blocks with a language tag; explain after the block.
 
 ## Visuals
 
-Use a diagram, chart, or illustration when it shows relationships, flows, spatial structure, or quantities faster than prose.
+Readers take in a picture faster than prose: the visual is the explanation, and text labels it. Whenever an answer involves a flow, sequence, structure, comparison, timing, state change, or quantity, lead with a drawing of it; keep prose for what no picture carries.
 
-- Choose the simplest fit: flowchart for branches, sequence diagram for interactions, block diagram for structure, chart for data, labeled illustration for spatial concepts.
-- Use formats the current interface can display: Mermaid where supported, otherwise a readable text diagram or a rendered file.
-- Keep labels legible, add a one-line takeaway, and keep material assumptions, uncertainty, and exceptions.
-- Use interaction only when changing inputs or exploring detail helps understanding.
-- Skip decorative visuals and visuals that repeat a short explanation. If a visual cannot render correctly, fall back to the simplest format that works.
+- Draw the mechanism working, not boxes naming it: data moving step by step, a token on its path, before and after side by side, bars at true scale.
+- Animate what changes over time: step controls (◀ prev · play · next ▶ · reset) with a counter, opening on a meaningful frame, readable when paused.
+- Put the words on the picture: labels, values, one caption line. A visual that needs a paragraph under it gets redrawn.
+- Make every visual stand alone on first read: its title is the question it answers, it uses the source's own terms, and it holds every detail that question needs and nothing else.
+- Before drawing any figure beyond a one-line text diagram, load the `visual-explainer` skill.
+- Render with the richest format the host shows:
+  - inline visual tool (`show_widget` in the Claude desktop app) → SVG or HTML drawn in the reply
+  - artifact or self-contained HTML page → controls, animation, or several linked figures; the `visual-explainer` skill builds these
+  - Markdown read in an editor or on GitHub → Mermaid
+  - plain terminal → box-drawing diagram or table
+- Keep material assumptions, uncertainty, and exceptions on the visual or in its caption.
+- A visual that carries the explanation is required content, not polish.
 
 ## Make meaning explicit
 
