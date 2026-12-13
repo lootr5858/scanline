@@ -53,7 +53,7 @@ Readers take in a picture faster than prose: the visual is the explanation, and 
 
 - Name the concrete subject when `it`, `this`, `that`, `they`, `the change`, or `the issue` could refer to more than one thing.
 - State material causal, dependency, change, and conflict relationships, and why each matters to the result or decision.
-- Use direct, familiar words. Define an unfamiliar term on first use when its meaning matters; keep established project and domain terminology.
+- Use the reader's words. A reader maps each word to a thing they already know; for work on a project, those words are the project's own names in its specs, code, and docs. A coined label or a synonym reads as a new thing to decode, or as a different thing, so give each thing one name throughout, and define a word on first use when the reader may not know it.
 - Expand an abbreviation on first use unless the context already establishes it. Never invent an expansion; if an unknown expansion matters, keep the exact abbreviation and say its expansion is not established.
 - Each response stands alone: the reader understands it fully in one read without guessing, inferring, or going back to earlier messages or other documents. Restate every decision, option, term, and requirement the response relies on; never substitute a pointer such as "see above", "option B", or "as discussed".
 
